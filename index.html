@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wind Sports Watch</title>
+<meta name="description" content="Wind Sports Watch, the wind forecast watch face for Wear OS.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap">
+<style>
+  :root { --sky: #2b6f9e; --sea: #123c5a; --sand: #e8c77a; --text: #f4f8fa; --soft: #cfe1ec; }
+  html, body { height: 100%; }
+  body {
+    margin: 0; display: grid; place-items: center; text-align: center;
+    background: linear-gradient(170deg, var(--sky) 0%, var(--sea) 100%);
+    border-top: 6px solid var(--sand); box-sizing: border-box;
+    color: var(--text); font-family: "Nunito Sans", system-ui, sans-serif; font-size: 18px; line-height: 1.6;
+    padding: 2rem max(16px, env(safe-area-inset-right, 0px)) 2rem max(16px, env(safe-area-inset-left, 0px));
+  }
+  main { display: grid; gap: 1rem; justify-items: center; max-width: 32rem; }
+  .arrows { display: flex; gap: 12px; }
+  .arrows svg { width: 22px; height: 27px; }
+  h1 { font-family: "Barlow Semi Condensed", "Nunito Sans", system-ui, sans-serif; font-size: clamp(2.5rem, 9vw, 3.5rem); line-height: 1; margin: 0; }
+  p { margin: 0; color: var(--soft); }
+  a { color: var(--sand); font-weight: 700; text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--sand); outline-offset: 3px; border-radius: 2px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="arrows" aria-hidden="true">
+    <svg viewBox="0 0 18 22"><path d="M9 1 L16 10 H11 V21 H7 V10 H2 Z" fill="#3fbf5a"/></svg>
+    <svg viewBox="0 0 18 22"><path d="M9 1 L16 10 H11 V21 H7 V10 H2 Z" fill="#3fbf5a"/></svg>
+    <svg viewBox="0 0 18 22"><path d="M9 1 L16 10 H11 V21 H7 V10 H2 Z" fill="#f2d230"/></svg>
+    <svg viewBox="0 0 18 22"><path d="M9 1 L16 10 H11 V21 H7 V10 H2 Z" fill="#f2d230"/></svg>
+    <svg viewBox="0 0 18 22"><path d="M9 1 L16 10 H11 V21 H7 V10 H2 Z" fill="#e5483a"/></svg>
+  </div>
+  <h1>Wind Sports Watch</h1>
+  <p>The wind now and for the next 12 hours, coloured for your sport. A watch face for Wear OS.</p>
+  <p><a href="privacy-policy.html">Privacy policy</a></p>
+  <p>Contact: omnidropgame@gmail.com</p>
+</main>
+</body>
+</html>

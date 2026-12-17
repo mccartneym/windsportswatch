@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wind Sports Watch Privacy Policy</title>
+<meta name="description" content="Privacy policy for Wind Sports Watch, the wind forecast watch face for Wear OS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap">
+<style>
+  /* Layout: one reading column, a sky-to-sea header with a row of wind arrows, plain text below */
+  :root {
+    --sky: #2b6f9e;
+    --sea: #123c5a;
+    --sand: #e8c77a;
+    --paper: #f5f7f8;
+    --ink: #17252f;
+    --muted: #53636e;
+    --rule: #d5dde2;
+    --green: #3fbf5a;
+    --yellow: #f2d230;
+    --link: #1b6a9c;
+    --panel: #ffffff;
+    --font-display: "Barlow Semi Condensed", "Nunito Sans", system-ui, sans-serif;
+    --font-body: "Nunito Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #0f171d; --ink: #e6ecef; --muted: #a0afb8; --rule: #26343d;
+      --link: #7cc4f2; --panel: #16212a; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #0f171d; --ink: #e6ecef; --muted: #a0afb8; --rule: #26343d;
+    --link: #7cc4f2; --panel: #16212a; color-scheme: dark;
+  }
+
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 17px; line-height: 1.65; }
+
+  header {
+    background: linear-gradient(170deg, var(--sky) 0%, var(--sea) 100%);
+    border-bottom: 6px solid var(--sand);
+    color: #f4f8fa;
+  }
+  .wrap {
+    max-width: 44rem; margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  header .wrap { padding-block: 2.5rem 2rem; display: grid; gap: 0.75rem; }
+  .arrows { display: flex; gap: 10px; }
+  .arrows svg { width: 18px; height: 22px; }
+  h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.1; margin: 0; text-wrap: balance; }
+  .meta { margin: 0; color: #cfe1ec; font-size: 0.95rem; }
+
+  main .wrap { padding-block: 2rem 4rem; display: grid; gap: 2rem; }
+
+  .glance { background: var(--panel); border: 1px solid var(--rule); border-radius: 12px; padding: 1.25rem 1.5rem; }
+  .glance h2 { margin-top: 0; }
+  .glance ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+  .glance li { display: grid; grid-template-columns: 1.25rem 1fr; gap: 0.6rem; align-items: start; }
+  .glance li::before { content: ""; width: 10px; height: 10px; margin: 0.55em 0 0 1px; border-radius: 50%; background: var(--sky); }
+
+  section { display: grid; gap: 0.25rem; }
+  h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; line-height: 1.25; margin: 0 0 0.25rem; text-wrap: balance; }
+  p, ul { margin: 0 0 0.75rem; max-width: 65ch; }
+  ul { padding-left: 1.25rem; }
+  li + li { margin-top: 0.35rem; }
+  strong { font-weight: 700; }
+  a { color: var(--link); text-underline-offset: 2px; }
+  a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+  .perm { font-weight: 700; }
+  .email { font-weight: 700; user-select: all; }
+  footer { border-top: 1px solid var(--rule); padding-top: 1.25rem; color: var(--muted); font-size: 0.95rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="arrows" aria-hidden="true">
+      <svg viewBox="0 0 18 22"><path d="M9 1 L16 10 H11 V21 H7 V10 H2 Z" fill="#3fbf5a"/></svg>
+      <svg viewBox="0 0 18 22"><path d="M9 1 L16 10 H11 V21 H7 V10 H2 Z" fill="#3fbf5a"/></svg>
+      <svg viewBox="0 0 18 22"><path d="M9 1 L16 10 H11 V21 H7 V10 H2 Z" fill="#f2d230"/></svg>
+      <svg viewBox="0 0 18 22"><path d="M9 1 L16 10 H11 V21 H7 V10 H2 Z" fill="#f2d230"/></svg>
+      <svg viewBox="0 0 18 22"><path d="M9 1 L16 10 H11 V21 H7 V10 H2 Z" fill="#e5483a"/></svg>
+    </div>
+    <h1>Wind Sports Watch Privacy Policy</h1>
+    <p class="meta">Effective 17 December 2026</p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="glance">
+      <h2>At a glance</h2>
+      <ul>
+        <li>The app uses your watch's approximate location, only to get the wind forecast for where you are.</li>
+        <li>It sends that location to Open-Meteo, the weather service, and to no one else. We never receive it.</li>
+        <li>Your last location, the latest forecast and your settings stay on your watch.</li>
+        <li>There are no accounts and no ads, and we don't track you.</li>
+      </ul>
+    </div>
+
+    <section>
+      <h2>Who we are</h2>
+      <p>Wind Sports Watch is a watch face for Wear OS that shows the wind now and for the next 12 hours, coloured for your sport. It comes as two parts on Google Play: the watch face, and the Wind Sports Watch app, which gets the forecast and holds the settings. In this policy, "we" means the developer of Wind Sports Watch, and "the app" means both parts. You can reach us at <span class="email">omnidropgame@gmail.com</span>.</p>
+    </section>
+
+    <section>
+      <h2>Your location</h2>
+      <p>The app asks for your <strong>approximate</strong> location, never your precise one. Android blurs it to within a few kilometres, which is enough for a wind forecast, as the forecast covers squares about 2 km across.</p>
+      <p>The app reads your location when you open it. If you allow location "All the time", it also reads it in the background, about every 30 minutes, even when the app is closed, so the watch face stays up to date as you travel. The app explains this before Android asks you, and works without it: the face then shows the wind for the last place it knew.</p>
+      <p>Your watch works out its location with Google Play services, part of Wear OS, under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+    </section>
+
+    <section>
+      <h2>Open-Meteo</h2>
+      <p>To get the forecast, the app sends your approximate location, as latitude and longitude, to <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>, which provides the weather data. The request is encrypted (HTTPS). Like any request over the internet, it also carries your watch's or phone's internet (IP) address. Nothing else about you is sent: no name, account, or device identifier.</p>
+      <p>Open-Meteo says it logs the internet (IP) address and web address (URL) of each request, to monitor how its service is used, and deletes these logs after 90 days. For this app, the web address includes the approximate location. See its <a href="https://open-meteo.com/en/terms#privacy" target="_blank" rel="noopener">terms and privacy notice</a>.</p>
+    </section>
+
+    <section>
+      <h2>What the app keeps on your watch</h2>
+      <p>The app saves these things in its own storage on your watch:</p>
+      <ul>
+        <li>the last location it found, so the face can still show the wind when a new location can't be found</li>
+        <li>the latest forecast from Open-Meteo</li>
+        <li>your settings: your sport, its wind ranges, the units and whether to show the background picture</li>
+      </ul>
+      <p>None of this is sent to us or anyone else. Other apps can't read it, and we can't see it. The app is set not to be included in Android's backup to your Google account, so it stays on the watch.</p>
+    </section>
+
+    <section>
+      <h2>Permissions</h2>
+      <ul>
+        <li><span class="perm">Approximate location</span>: to get the forecast for where you are.</li>
+        <li><span class="perm">Location in the background</span> (Android's "All the time"): to keep the forecast up to date while the app is closed. You can choose "While using app" instead.</li>
+        <li><span class="perm">Network access</span> and <span class="perm">network state</span>: to download the forecast from Open-Meteo, and to wait until the watch is connected before trying.</li>
+        <li><span class="perm">Keep awake</span>, <span class="perm">run at startup</span> and <span class="perm">foreground service</span>: Android's background scheduler, which the app uses for its downloads, adds these to finish a download and to carry on after the watch restarts. The app doesn't run anything else in the background, and shows no notifications.</li>
+      </ul>
+      <p>The watch face part has no code and no permissions. It shows only what the app gives it.</p>
+    </section>
+
+    <section>
+      <h2>Google Play</h2>
+      <p>Google Play installs and updates the app. If you've agreed to share usage and diagnostics with Google, Google may send us anonymous crash reports and statistics through the Play Console. They don't include your location or anything that identifies you. Google's handling of this is covered by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+    </section>
+
+    <section>
+      <h2>Emailing us</h2>
+      <p>If you email us, we receive your email address and whatever you write, and use them only to read and reply to your message. Ask us and we'll delete your emails.</p>
+    </section>
+
+    <section>
+      <h2>Children</h2>
+      <p>The app isn't made for children, and doesn't send us personal information from anyone. A child's watch would send its approximate location to Open-Meteo in the same way as anyone else's.</p>
+    </section>
+
+    <section>
+      <h2>Stopping and deleting</h2>
+      <ul>
+        <li>To stop the app using your location, turn location off for it on your watch, in Settings, Apps, Wind Sports Watch, Permissions. The face then shows no new wind.</li>
+        <li>To delete what the app keeps, clear its storage in the same place, or uninstall the app, which removes all of it.</li>
+      </ul>
+      <p>There's nothing for us to delete on our side, apart from any emails you've sent us. Open-Meteo deletes its logs after 90 days.</p>
+    </section>
+
+    <section>
+      <h2>Changes to this policy</h2>
+      <p>If the app changes in a way that affects your privacy, we'll update this policy and its effective date above before that version of the app is released.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Questions about this policy or your data: <span class="email">omnidropgame@gmail.com</span></p>
+    </section>
+
+    <footer>Wind Sports Watch · Privacy Policy · Effective 17 December 2026</footer>
+  </div>
+</main>
+</body>
+</html>
