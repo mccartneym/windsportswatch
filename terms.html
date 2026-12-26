@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wind Sports Watch Terms of Service</title>
+<meta name="description" content="Terms of service for Wind Sports Watch, the wind forecast watch face for Wear OS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap">
+<style>
+  /* Layout: one reading column, a sky-to-sea header with a row of wind arrows, plain text below */
+  :root {
+    --sky: #2b6f9e;
+    --sea: #123c5a;
+    --sand: #e8c77a;
+    --paper: #f5f7f8;
+    --ink: #17252f;
+    --muted: #53636e;
+    --rule: #d5dde2;
+    --green: #3fbf5a;
+    --yellow: #f2d230;
+    --link: #1b6a9c;
+    --panel: #ffffff;
+    --font-display: "Barlow Semi Condensed", "Nunito Sans", system-ui, sans-serif;
+    --font-body: "Nunito Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #0f171d; --ink: #e6ecef; --muted: #a0afb8; --rule: #26343d;
+      --link: #7cc4f2; --panel: #16212a; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #0f171d; --ink: #e6ecef; --muted: #a0afb8; --rule: #26343d;
+    --link: #7cc4f2; --panel: #16212a; color-scheme: dark;
+  }
+
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 17px; line-height: 1.65; }
+
+  header {
+    background: linear-gradient(170deg, var(--sky) 0%, var(--sea) 100%);
+    border-bottom: 6px solid var(--sand);
+    color: #f4f8fa;
+  }
+  .wrap {
+    max-width: 44rem; margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  header .wrap { padding-block: 2.5rem 2rem; display: grid; gap: 0.75rem; }
+  .arrows { display: flex; gap: 10px; }
+  .arrows svg { width: 18px; height: 22px; }
+  h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.1; margin: 0; text-wrap: balance; }
+  .meta { margin: 0; color: #cfe1ec; font-size: 0.95rem; }
+
+  main .wrap { padding-block: 2rem 4rem; display: grid; gap: 2rem; }
+
+  .glance { background: var(--panel); border: 1px solid var(--rule); border-radius: 12px; padding: 1.25rem 1.5rem; }
+  .glance h2 { margin-top: 0; }
+  .glance ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+  .glance li { display: grid; grid-template-columns: 1.25rem 1fr; gap: 0.6rem; align-items: start; }
+  .glance li::before { content: ""; width: 10px; height: 10px; margin: 0.55em 0 0 1px; border-radius: 50%; background: var(--sky); }
+
+  section { display: grid; gap: 0.25rem; }
+  h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; line-height: 1.25; margin: 0 0 0.25rem; text-wrap: balance; }
+  p, ul { margin: 0 0 0.75rem; max-width: 65ch; }
+  ul { padding-left: 1.25rem; }
+  li + li { margin-top: 0.35rem; }
+  strong { font-weight: 700; }
+  a { color: var(--link); text-underline-offset: 2px; }
+  a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+  .perm { font-weight: 700; }
+  .email { font-weight: 700; user-select: all; }
+  footer { border-top: 1px solid var(--rule); padding-top: 1.25rem; color: var(--muted); font-size: 0.95rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="arrows" aria-hidden="true">
+      <svg viewBox="0 0 18 22"><path d="M9 1 L16 10 H11 V21 H7 V10 H2 Z" fill="#3fbf5a"/></svg>
+      <svg viewBox="0 0 18 22"><path d="M9 1 L16 10 H11 V21 H7 V10 H2 Z" fill="#3fbf5a"/></svg>
+      <svg viewBox="0 0 18 22"><path d="M9 1 L16 10 H11 V21 H7 V10 H2 Z" fill="#f2d230"/></svg>
+      <svg viewBox="0 0 18 22"><path d="M9 1 L16 10 H11 V21 H7 V10 H2 Z" fill="#f2d230"/></svg>
+      <svg viewBox="0 0 18 22"><path d="M9 1 L16 10 H11 V21 H7 V10 H2 Z" fill="#e5483a"/></svg>
+    </div>
+    <h1>Wind Sports Watch Terms of Service</h1>
+    <p class="meta">Effective 26 December 2026</p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="glance">
+      <h2>At a glance</h2>
+      <ul>
+        <li>The app shows a weather forecast. Forecasts can be wrong, late or missing.</li>
+        <li><strong>Don't rely on it alone to decide whether it's safe to go out.</strong></li>
+        <li>There are no accounts and no ads.</li>
+        <li>If something you paid for doesn't work, email us. You keep all your legal rights.</li>
+      </ul>
+    </div>
+
+    <section>
+      <h2>Who we are</h2>
+      <p>Wind Sports Watch is a watch face for Wear OS that shows the wind now and for the next 10 hours, coloured for your sport. It comes as two parts on Google Play: the watch face, and the Wind Sports Watch app. It is made by Michael McCartney, an individual developer in the United Kingdom. In these terms, "we" means Michael McCartney, and "the app" means both parts. You can reach us at <span class="email">omnidropgame@gmail.com</span>.</p>
+      <p>By using the app you agree to these terms. You get the app through Google Play, so <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener">Google Play's terms</a> apply too. Our <a href="privacy-policy.html">privacy policy</a> explains what happens to your information.</p>
+    </section>
+
+    <section>
+      <h2>Forecasts and your safety</h2>
+      <p>Wind sports can be dangerous. The app shows a computer forecast for an area around your approximate location, <strong>not a measurement of the wind where you are</strong>. Even "now" is a forecast. Real wind can be stronger, gustier or from another direction, especially near hills, cliffs, buildings and the coast.</p>
+      <p>The forecast can also be out of date or for the wrong place, for example if your watch is offline or can't find your location.</p>
+      <p>The colours compare the forecast with the wind ranges in your settings. <strong>A green colour doesn't mean it's safe.</strong> They don't take account of your skill, your equipment, tides, waves, storms or other hazards.</p>
+      <p>Before you go out:</p>
+      <ul>
+        <li>check an official forecast and any weather warnings</li>
+        <li>look at the actual conditions, and use a wind meter or local readings if you can</li>
+        <li>follow the advice of your club, instructor or site, and stay within your ability</li>
+      </ul>
+      <p>Don't use the app for navigation, for emergencies, or for flying decisions without proper aviation weather information.</p>
+    </section>
+
+    <section>
+      <h2>Where the forecast comes from</h2>
+      <p>Weather data comes from <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>, under the <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> licence. The app picks out the wind and adds the colours. We don't run Open-Meteo, so the forecast may sometimes be unavailable. We may change the weather service, and will update this page and the privacy policy if we do.</p>
+    </section>
+
+    <section>
+      <h2>Using the app</h2>
+      <p>You may install the app and use it for your own personal, non-commercial enjoyment, on any device where Google Play lets you. Please don't copy, sell or pass off the app as your own, or take it apart to do so, except where the law allows it.</p>
+      <p>We own the app and its content, or have permission to use them.</p>
+    </section>
+
+    <section>
+      <h2>Paying and refunds</h2>
+      <p>If we offer the app, or anything in it, for sale, the price and what you get are shown on Google Play before you buy. Google Play processes the payment.</p>
+      <p>You can ask Google for a refund under <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">Google Play's refund policy</a>. If Google can't help, or what you bought isn't working, email us.</p>
+    </section>
+
+    <section>
+      <h2>Your legal rights</h2>
+      <p>If you buy something from us, the law says it must be of satisfactory quality, fit for purpose and as described. If it isn't, you may be entitled to a repair, a replacement, or some or all of your money back. Email us and we'll put it right.</p>
+      <p>Nothing in these terms takes away or limits those rights, or any other rights you have by law. In the UK, <a href="https://www.citizensadvice.org.uk" target="_blank" rel="noopener">Citizens Advice</a> can explain them.</p>
+    </section>
+
+    <section>
+      <h2>Updates</h2>
+      <p>We may update the app to fix problems, add things or keep it working on new versions of Wear OS. We can't promise to update it for ever or that it will run on every future watch.</p>
+    </section>
+
+    <section>
+      <h2>What we're responsible for</h2>
+      <p>We're responsible for loss or damage that's a foreseeable result of our breaking these terms or not using reasonable care. We're not responsible for loss that wasn't foreseeable, or for business losses, as the app is for personal use.</p>
+      <p>We don't exclude or limit our responsibility where the law doesn't allow it, including for death or personal injury caused by our negligence, for fraud, or for your rights in things you've bought.</p>
+    </section>
+
+    <section>
+      <h2>Which law applies</h2>
+      <p>These terms are governed by the law of England and Wales. If you live somewhere else, including Scotland or Northern Ireland, you also keep any protection your local consumer law gives you, and you can bring a claim in your local courts.</p>
+    </section>
+
+    <section>
+      <h2>Changes to these terms</h2>
+      <p>If we change these terms, we'll update this page and its effective date above. A change won't take away anything you've already paid for.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Questions, problems or complaints: <span class="email">omnidropgame@gmail.com</span></p>
+    </section>
+
+    <footer>Wind Sports Watch · Terms of Service · Effective 26 December 2026</footer>
+  </div>
+</main>
+</body>
+</html>
