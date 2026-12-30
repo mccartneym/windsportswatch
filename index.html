@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wind Sports Watch</title>
+<link rel="canonical" href="https://windsportswatch.com/">
 <meta name="description" content="Wind Sports Watch, the wind forecast watch face for Wear OS.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap">
 <style>
   :root { --sky: #2b6f9e; --sea: #123c5a; --sand: #e8c77a; --text: #f4f8fa; --soft: #cfe1ec; }
-  html, body { height: 100%; }
+  html { height: 100%; }
   body {
-    margin: 0; display: grid; place-items: center; text-align: center;
+    margin: 0; min-height: 100%; display: grid; place-items: center; text-align: center;
     background: linear-gradient(170deg, var(--sky) 0%, var(--sea) 100%);
     border-top: 6px solid var(--sand); box-sizing: border-box;
     color: var(--text); font-family: "Nunito Sans", system-ui, sans-serif; font-size: 18px; line-height: 1.6;
@@ -23,6 +24,9 @@
   p { margin: 0; color: var(--soft); }
   a { color: var(--sand); font-weight: 700; text-underline-offset: 3px; }
   a:focus-visible { outline: 2px solid var(--sand); outline-offset: 3px; border-radius: 2px; }
+  nav { margin-top: 1rem; font-size: 16px; }
+  h2 { font-size: 1rem; margin: 0; }
+  nav ul { list-style: none; margin: 0; padding: 0; color: var(--soft); }
 </style>
 </head>
 <body>
@@ -38,6 +42,13 @@
   <p>The wind now and for the next 10 hours, coloured for your sport. A watch face for Wear OS.</p>
   <p><a href="privacy-policy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a></p>
   <p>Contact: omnidropgame@gmail.com</p>
+  <nav aria-labelledby="more">
+      <h2 id="more">Also from the same developer</h2>
+      <ul>
+        <li><a href="https://hourlyweatherwatch.com">Hourly Weather Watch</a>, a watch face that shows when it will rain</li>
+        <li><a href="https://omnidrop5.com">OmniDrop 5</a>, a five-in-a-row game for Android</li>
+      </ul>
+  </nav>
 </main>
 </body>
 </html>
